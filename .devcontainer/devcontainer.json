@@ -1,0 +1,15 @@
+{
+  "name": "First Project",
+  "image": "mcr.microsoft.com/devcontainers/universal:2-linux",
+  "customizations": {
+    "codespaces": {
+      "idleTimeout": "72h"
+    },
+    "vscode": {
+      "extensions": [
+        "ms-vscode.vscode-json"
+      ]
+    }
+  },
+  "postCreateCommand": "echo 'Codespace setup completed!'"
+}
