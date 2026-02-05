@@ -4,12 +4,7 @@
   "customizations": {
     "codespaces": {
       "idleTimeout": "72h"
-    },
-    "vscode": {
-      "extensions": [
-        "ms-vscode.vscode-json"
-      ]
     }
   },
-  "postCreateCommand": "echo 'Codespace setup completed!'"
+  "postCreateCommand": "echo 'Codespace setup completed!' && echo 'Ready to run setup script.'"
 }
